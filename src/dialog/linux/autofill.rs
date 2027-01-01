@@ -3,6 +3,7 @@ use std::cell::RefCell;
 use std::rc::Rc;
 
 slint::slint! {
+    #[edition = "1.19"]
     import { Button } from "std-widgets.slint";
 
     export component AutofillDialog inherits Window {

@@ -233,14 +233,11 @@ fn main() {
                         match store.write(id, secret.as_bytes()) {
                             Ok(()) => break,
                             Err(e) => {
-                                eprintln!(
-                                    "ssh-askpass-rs: warning: failed to save password: {e}"
-                                );
+                                eprintln!("ssh-askpass-rs: warning: failed to save password: {e}");
                                 #[cfg(target_os = "linux")]
                                 {
-                                    let msg = format!(
-                                        "Secret store is unavailable: {e}\nTry again?"
-                                    );
+                                    let msg =
+                                        format!("Secret store is unavailable: {e}\nTry again?");
                                     if confirm_retry(tty.as_mut(), &msg) {
                                         continue;
                                     }

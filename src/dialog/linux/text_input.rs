@@ -6,6 +6,7 @@ use std::rc::Rc;
 use zeroize::Zeroizing;
 
 slint::slint! {
+    #[edition = "1.19"]
     import { Button, CheckBox, LineEdit } from "std-widgets.slint";
 
     export component TextInputDialog inherits Window {
