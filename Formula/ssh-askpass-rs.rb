@@ -1,10 +1,10 @@
 class SshAskpassRs < Formula
   desc "macOS SSH askpass helper with native dialogs and Keychain integration"
   homepage "https://github.com/dislabled/ssh-askpass-rs"
-  url "https://github.com/dislabled/ssh-askpass-rs/releases/download/v0.3.2/ssh-askpass-rs-macos.tar.gz"
-  sha256 "250e2f1c105d81fc5132a01e9c81e012819b34f3be75236c387a2fcfd86fb19d"
+  url "https://github.com/dislabled/ssh-askpass-rs/releases/download/v0.3.3/ssh-askpass-rs-macos.tar.gz"
+  sha256 "28b75a504f5e88dfa31ae97c659933e90dcc5f3ff0767da495e614fc1ed4a0a0"
   license "GPL-3.0-only"
-  version "0.3.2"
+  version "0.3.3"
 
   depends_on :macos => :sonoma
 
